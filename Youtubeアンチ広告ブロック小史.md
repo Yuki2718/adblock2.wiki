@@ -46,7 +46,7 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 ### 2023/09
 
-- 2023/09/08 uBlock Originがフィルター配布に使うCDNの中で最も更新が遅い`statically.io`がQuick fixesの配布CDNから除外される。
+- 2023/09/08 uBlock Origin、フィルター配布に使うCDNの中で最も更新が遅い`statically.io`をQuick fixesの配布CDNから除外される。
 
 - 2023/09/14 uBlock Origin、`json-prune-fetch-response`に移行。Youtubeは`ab_det_sc_inj`下で`rpnt`を検知しようとしたがすれ違いとなる。
 
@@ -58,7 +58,7 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 - 2023/10/04 合同チーム、`propsToMatch`の指定で回避。
 
-- 2023/10/06 AdamWr、Youtube`Object.defineProperty`を用いてURLをセットすることに注目し`trusted-replace-fetch-response`の改善策を提案。
+- 2023/10/06 AdamWr、Youtubeが`Object.defineProperty`を用いてURLをセットすることに注目し`trusted-replace-fetch-response`の改善策を提案。
 
 - 2023/10/07 Brave、信頼済みスクリプトレット未対応により一時的にスタックトレース指定の`json-prune`に移行。
 
@@ -66,7 +66,7 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 - 2023/10/10 stephenhawk8054、RedditでA/Bテストフラグの上書きテストを依頼し有効性を確認、フィルターに追加。同日内にYoutubeがカウンター。Braveが信頼済みスクリプトレットに対応。Edgeの追跡防止が厳重設定だと検知されるとの報道。
 
-- 2023/10/11 iOS用Braveでスクリプトレット内の文字列置換未対応による不具合の報告。
+- 2023/10/11 iOS用Braveでスクリプトレット内の文字列置換未対応による不具合の報告。合同チーム、Adblock PlusのMonztAから技術的質問を受け回答。 
 
 - 2023/10/13 Youtube、初めて一日に二回アンチ広告ブロックを更新。Yuki2718、旧`json-prune`ルールが検知を起こさなくなっていることに気づき採用。Adblock Plus、Youtubeの警告に対応すると発表。
 
@@ -82,7 +82,7 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 - 2023/10/20 stephenhawk8054、実生活での不幸にRedditでのクレーマー対応が重なりRedditを辞める。uBlock Origin subredditのYoutubeメガスレッドはしばらくの間投稿制限（投稿は可能だが、一般ユーザーには非表示）。
 
-- 2023/10/21 センシティブなトピックを扱う動画での広告漏れが確認され、対応。これらの動画では通常の`fetch`ではなく、URLの異なる`xmlhttprequest`が広告配信に使われるため。AdamWr、Youtubeの検知確認メカニズムを解析し罠と比較されるベースを操作する方法を発案。これをもとにuBlock Originは`trusted-prune-inbound-object`を実装。他拡張機能等の干渉にもロバストという利点があった。AdGuard、AdGuardポップアップフィルタに警告の非表示ルールを試験的に追加。
+- 2023/10/21 センシティブなトピックを扱う動画での広告漏れが確認され、対応。これらの動画では通常の`fetch`ではなく、URLの異なる`xmlhttprequest`が広告配信に使われるため。AdamWr、Youtubeの検知確認メカニズムを解析し罠と比較されるベースを操作する方法を発案。これをもとにuBlock Originは`trusted-prune-inbound-object`を実装。他拡張機能等の干渉にもロバストという利点があった。AdGuard、AdGuardポップアップフィルタに警告の非表示ルールを試験的に追加。合同チーム、Ghosteryのchrmodから技術的質問を受け回答。 
 
 - 2023/10/23 uBlock Origin、uBlock filters - AnnoyancesとAdGuard迷惑要素フィルタに`aost`で警告を直接ブロックするルールを改めて追加。先行して追加したAdGuard Japanese filter Plusで目立った不具合報告がなかったため。
 
@@ -112,7 +112,7 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 - 2023/11/14 再生リスト、かつ、何らかの条件のもとで正規表現の過剰マッチングによる不具合が報告され対応。
 
-- 2023/11/16 Youtube、Adblock PlusとFadBlockの再生時間操作をA/Bテスト`ab_pl_man`のもとで検知。一部のユーザーでこれによる遅延がブロッカー無効でも発生。
+- 2023/11/16 Youtube、Adblock PlusとFadBlockの再生時間操作をA/Bテスト`ab_pl_man`のもとで検知。一部のユーザーでこれによる遅延がブロッカー無効でも発生。AdGuardポップアップフィルタの警告非表示ルールも検知されエラーを出すようになる。
 
 - 2023/11/18 Youtube、一日三回のアンチ広告ブロック更新。A/Bテスト`ab_det_apb_b`と`ab_net_tp_e`のもと（AND条件）でEasyListのネットワークルールを標的に。EasyList、当該ルールを削除。
 
