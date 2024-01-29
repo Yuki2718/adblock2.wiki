@@ -50,7 +50,7 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 - 2023/09/14 uBlock Origin、`json-prune-fetch-response`に移行。Youtubeは`ab_det_sc_inj`下で`rpnt`を検知しようとしたがすれ違いとなる。
 
-- 2023/09/22 Firefox ESR 102やChrome portable 103.0.5060.134では`json-prune-fetch-response`が正常に機能しないことがわかり、`trusted-replace-fetch-response`に切り替え。
+- 2023/09/22 uBlock Origin、Firefox ESR 102やChrome portable 103.0.5060.134では`json-prune-fetch-response`が正常に機能しないことが判明したため、`trusted-replace-fetch-response`に切り替え。
 
 ### 2023/10
 
@@ -106,11 +106,11 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 - 2023/11/09 Youtube、再度ベース操作をカウンター。対応は可能だったものの、合同チームで協議しこれ以上のベース操作は取りやめ。
 
-- 2023/11/10 Adblock Plus、FadBlockと同様の再生時間操作による広告スキップに切り替え。FadBlockが`isTrusted = false`の自動クリックにより検知されることが判明。
+- 2023/11/10 Adblock Plus、FadBlockと同様の再生時間操作による広告スキップに切り替え。FadBlockが`isTrusted = false`の自動クリックにより検知されることが判明（クリックされた場合のみ検知する受動的検知）。
 
 - 2023/11/12 stephenhawk8054、Youtubeの罠リクエストによる遅延を標準リストで対処することを提案するが、AdamWrとYuki2718はサイト自身の問題として反対。
 
-- 2023/11/14 特定の動画、かつ、何らかの条件のもとで正規表現の過剰マッチングによる不具合が報告され対応。
+- 2023/11/14 再生リスト、かつ、何らかの条件のもとで正規表現の過剰マッチングによる不具合が報告され対応。
 
 - 2023/11/16 Youtube、Adblock PlusとFadBlockの再生時間操作をA/Bテスト`ab_pl_man`のもとで検知。一部のユーザーでこれによる遅延がブロッカー無効でも発生。
 
