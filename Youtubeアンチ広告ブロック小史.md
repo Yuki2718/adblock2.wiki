@@ -36,7 +36,7 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 - 2023/08/02 uBlock Origin、`obligatoryProps`の枯渇により`aost`で警告を直接ブロックする方法に切り替え。Windows 7, 8, 8.1上のBraveでこれによる不具合が発生。
 
-- 2023/08/04 Youtube、`aost`をカウンター。配列番号まで用いた`obligatoryProps`に切り替え。
+- 2023/08/04 Youtube、`aost`をカウンター。uBlock Origin、配列番号まで用いた`obligatoryProps`に切り替え。
 
 - 2023/08/11 stephenhawk8054、広告スキップをテスト。ミッドロール広告でインタラプションが発生するとわかり、採用はせず。Youtube、カウントダウンタイマー付きポップアップを導入。
 
@@ -132,6 +132,6 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 ### 2024/01
 
-- 2024/01/11 uBlock Origin、`uritransform`ルールを安定板でも有効化。Yuki2718、Youtubeが警告削除でエラーを出すメカニズムを解析し、エラーを出さずに警告を削除する方法を開発。
+- 2024/01/11 uBlock Origin、`uritransform`ルールを安定板でも有効化。Yuki2718、Youtubeが警告削除でエラーを出す仕組みを解析し、エラーを出さずに警告を削除する方法を開発。
 
 - 2024/01/19 AdGuard、Youtubeの警告削除ルールをアプリ版製品とFirefox拡張機能に追加。
