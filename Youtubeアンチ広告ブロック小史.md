@@ -1,4 +1,4 @@
-Youtubeに関する議論を行っているList Authors ChatはSlack無料版のため、三か月更新がないスレッドは削除される。将来知りたいと思ったとしてもそのころにはなくなっているため、備忘録としてここに残します（非公開にする可能性あり）。
+Youtubeに関する議論を行っているList Authors ChatはSlack無料版のため、90日更新がないスレッドは見られなくなる。将来知りたいと思ったとしてもそのころにはなくなっているため、備忘録としてここに残します（非公開にする可能性あり）。
 
 AdamWrはAdGuard、stephenhawk8054とYuki2718はuBlock OriginでYoutubeのアンチ広告ブロック解析・対応を担当。Braveのryanbrをはじめとした関係者すべてを合わせてここでは合同チームと呼ぶ。gorhillはuBlock Originの開発者。BraveはQuick fixesを除くuBlock Originのフィルターリストと自前の組込みリストを用いている点に注意。敬称略。
 
@@ -76,13 +76,13 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 - 2023/10/16 uBlock Origin、URLを置換する`urltransform`（のちの`uritransform`）を実装。
 
-- 2023/10/18 AdGuard、フィルターの差分更新への取り組みを本格化し、各ブロッカー関係者に意見聴取。uBlock Origin、フィルター配布に使うjsDelivrを`@latest`に変更しタグ付け。
+- 2023/10/18 AdGuard、フィルターの差分更新への取り組みを本格化し、各ブロッカー関係者に意見聴取。uBlock Origin、フィルター配布に使うjsDelivrを`@latest`に変更しタグ付け。AdGuard、AdGuardポップアップフィルタに警告の非表示ルールを試験的に追加。
 
 - 2023/10/19 uBlock Origin、FirefoxとChromiumで対策を分ける二方面作戦を開始。drHyperion451がuBlock OriginのYoutube対応状況を確認できるサイトを構築。gorhill、深刻化するサーバー負荷の問題に対しリンククリックで更新する方法を発案。
 
 - 2023/10/20 stephenhawk8054、実生活での不幸にRedditでのクレーマー対応が重なりRedditを辞める。uBlock Origin subredditのYoutubeメガスレッドはしばらくの間投稿制限（投稿は可能だが、一般ユーザーには非表示）。
 
-- 2023/10/21 センシティブなトピックを扱う動画での広告漏れが確認され、対応。これらの動画では通常の`fetch`ではなく、URLの異なる`xmlhttprequest`が広告配信に使われるため。AdamWr、Youtubeの検知確認メカニズムを解析し罠と比較されるベースを操作する方法を発案。これをもとにuBlock Originは`trusted-prune-inbound-object`を実装。他拡張機能等の干渉にもロバストという利点があった。AdGuard、AdGuardポップアップフィルタに警告の非表示ルールを試験的に追加。合同チーム、Ghosteryのchrmodから技術的質問を受け回答。 
+- 2023/10/21 センシティブなトピックを扱う動画での広告漏れが確認され、対応。これらの動画では通常の`fetch`ではなく、URLの異なる`xmlhttprequest`が広告配信に使われるため。AdamWr、Youtubeの検知確認メカニズムを解析し罠と比較されるベースを操作する方法を発案。これをもとにuBlock Originは`trusted-prune-inbound-object`を実装。他拡張機能等の干渉にもロバストという利点があった。合同チーム、Ghosteryのchrmodから技術的質問を受け回答。 
 
 - 2023/10/23 uBlock Origin、uBlock filters - AnnoyancesとAdGuard迷惑要素フィルタに`aost`で警告を直接ブロックするルールを改めて追加。先行して追加したAdGuard Japanese filter Plusで目立った不具合報告がなかったため。
 
