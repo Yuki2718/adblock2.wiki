@@ -46,7 +46,7 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 ### 2023/09
 
-- 2023/09/08 uBlock Origin、フィルター配布に使うCDNの中で最も更新が遅い`statically.io`をQuick fixesの配布CDNから除外される。
+- 2023/09/08 uBlock Origin、フィルター配布に使うCDNの中で最も更新が遅い`statically.io`をQuick fixesの配布CDNから除外。
 
 - 2023/09/14 uBlock Origin、`json-prune-fetch-response`に移行。Youtubeは`ab_det_sc_inj`下で`rpnt`を検知しようとしたがすれ違いとなる。
 
@@ -76,6 +76,8 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 - 2023/10/16 uBlock Origin、URLを置換する`urltransform`（のちの`uritransform`）を実装。
 
+- 2023/10/17 Braveが正規表現内のカンマのエスケープに対応していないため広告漏れが発生。uBlock Origin側でシングルクォーテーションを用いエスケープを排除して対応。Youtube、A/Bテスト`ab_det_gen_re`下でより迂回の難しい罠リクエストを使用開始。uBlock Origin、`ab_det_gen_re`フラグの上書きをテスト。
+
 - 2023/10/18 AdGuard、フィルターの差分更新への取り組みを本格化し、各ブロッカー関係者に意見聴取。uBlock Origin、フィルター配布に使うjsDelivrを`@latest`に変更しタグ付け。AdGuard、AdGuardポップアップフィルタに警告の非表示ルールを試験的に追加。
 
 - 2023/10/19 uBlock Origin、FirefoxとChromiumで対策を分ける二方面作戦を開始。drHyperion451がuBlock OriginのYoutube対応状況を確認できるサイトを構築。gorhill、深刻化するサーバー負荷の問題に対しリンククリックで更新する方法を発案。
@@ -86,7 +88,7 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 - 2023/10/23 uBlock Origin、uBlock filters - AnnoyancesとAdGuard迷惑要素フィルタに`aost`で警告を直接ブロックするルールを改めて追加。先行して追加したAdGuard Japanese filter Plusで目立った不具合報告がなかったため。
 
-- 2023/10/25 Youtube、初めてEasyListのネットワークルールを標的にする。EasyListが当該ルールを削除。AdGuard拡張機能4.2.208がリリースされる。このバージョンより、AdamWrによる`trusted-replace-fetch-response`の改善案が有効。
+- 2023/10/25 Youtube、初めてEasyListのネットワークルールを標的にする。EasyListが当該ルールを削除。AdGuard拡張機能4.2.208がリリースされる。このバージョンより、AdamWrによる`trusted-replace-fetch-response`の改善案が有効。uBlock Origin、`ab_det_gen_re`フラグの上書きに依存しないルールに切り替え。
 
 - 2023/10/27 Youtube、uBlock Originの二方面作戦と`aost`による警告ブロックルールを同時にカウンター。対応するも同日内に改めてカウンター。倍速再生で広告をスキップするAd Acceleratorが公開される。
 
@@ -135,3 +137,9 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 - 2024/01/11 uBlock Origin、`uritransform`ルールを安定板でも有効化。Yuki2718、Youtubeが警告削除でエラーを出す仕組みを解析し、エラーを出さずに警告を削除する方法を開発。
 
 - 2024/01/19 AdGuard、Youtubeの警告削除ルールをアプリ版製品とFirefox拡張機能に追加。
+
+- 2024/01/27 uBlock Originで`uritransform`によりショートのレイアウトが崩れる問題が報告される。ひとまず置換対象を最新のIDにするが、サービスワーカーのキャッシュにより完全解決には至らず。`remove-cache-storage-item`スクリプトレットを追加。
+
+- 2024/01/28 uBlock Origin、キャッシュを削除する`rpnt`ルールを追加。
+
+- 2024/01/31 uBlock Origin、開発者ビルド限定で`remove-cache-storage-item`ルールを追加。
