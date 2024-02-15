@@ -52,6 +52,8 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 - 2023/09/22 uBlock Origin、Firefox ESR 102やChrome portable 103.0.5060.134では`json-prune-fetch-response`が正常に機能しないことが判明したため、`trusted-replace-fetch-response`に切り替え。
 
+- 2023/09/27 EasyList、Adblock PlusのAslatielによるスクリプトレットによるブロックが失敗したとき用のフォールバックルールを採用。
+
 ### 2023/10
 
 - 2023/10/03 Youtube、`json-prune-fetch-response`と`trusted-replace-fetch-response`をカウンター。
@@ -88,7 +90,7 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 - 2023/10/23 uBlock Origin、uBlock filters - AnnoyancesとAdGuard迷惑要素フィルタに`aost`で警告を直接ブロックするルールを改めて追加。先行して追加したAdGuard Japanese filter Plusで目立った不具合報告がなかったため。
 
-- 2023/10/25 Youtube、初めてEasyListのネットワークルールを標的にする。EasyListが当該ルールを削除。AdGuard拡張機能4.2.208がリリースされる。このバージョンより、AdamWrによる`trusted-replace-fetch-response`の改善案が有効。uBlock Origin、`ab_det_gen_re`フラグの上書きに依存しないルールに切り替え。
+- 2023/10/25 Youtube、09/27に追加されたEasyListのネットワークルールを標的にする。EasyListが当該ルールを削除。AdGuard拡張機能4.2.208がリリースされる。このバージョンより、AdamWrによる`trusted-replace-fetch-response`の改善案が有効。uBlock Origin、`ab_det_gen_re`フラグの上書きに依存しないルールに切り替え。
 
 - 2023/10/27 Youtube、uBlock Originの二方面作戦と`aost`による警告ブロックルールを同時にカウンター。対応するも同日内に改めてカウンター。倍速再生で広告をスキップするAd Acceleratorが公開される。
 
