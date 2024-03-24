@@ -154,11 +154,11 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 - 2024/02/21 Youtube、スクリプトID`09f82e1d`より動画フェッチ用のURLを変更、これに伴いAdGuardとBraveで広告が漏れるようになる。いずれも数時間内に対応。uBlock Originは`uritransform`により影響を受けず。一方、これによりプレイヤーが正しくスケールされない問題が発生。
 
-- 2024/02/22 stephenhawk8054、上記問題の緩和のためキャッシュを削除する`rpnt`ルールを調整。Youtube、問題があったのかスクリプトを02//21以前のものに巻き戻す。
+- 2024/02/22 stephenhawk8054、上記問題の緩和のためキャッシュを削除する`rpnt`ルールを調整。Youtube、問題があったのかスクリプトを02/21以前のものに巻き戻す。
 
-- 2024/02/24 SSAP広告に関する情報が初めて確認される。これは一部のアカウントのみを対象とし、フラグ操作などで配信させることはできない。通常のスキップができないことに加え、`ad-interrupting`などのクラスを持たないためAd Speedupでもスキップ不可（指定をただせばスキップ可）。Yuki2718、2024/02/17にAdGuardがコンテンツブロッカー向けに有効化した、スクリプトレット失敗時のフォールバックルールをuBlock Originに追加。
+- 2024/02/24 既存のルールではブロックできない、SSAP広告の情報が初めて確認される。これは一部のアカウントのみを対象とし、フラグ操作などで配信させることはできない。通常のスキップができないことに加え、`ad-interrupting`などのクラスを持たないためAd Speedupでもスキップ不可（指定をただせばスキップ可）。Yuki2718、2024/02/17にAdGuardがコンテンツブロッカー向けに有効化した、スクリプトレット失敗時のフォールバックルールをuBlock Originに追加。
 
-- 2024/02/25 uBlock Origin、Firefoxで`trusted-replace-fetch-response`ルールを無効化し`$replace`に一本化。Yuki2718、SSAP広告の痕跡を過去の`base.js`から追いこれが11月には存在していたことを確認。
+- 2024/02/25 uBlock Origin、Firefoxで`trusted-replace-fetch-response`ルールを無効化し`$replace`に一本化。Yuki2718、SSAP広告の痕跡を過去の`base.js`から追い、これが11月には存在していたことを確認。
 
 - 2024/02/26 stephenhawk8054とYuki2718、SSAP広告対象のRedditユーザーのアカウント共有を得て分析。stephenhawk8054、広告URLが`ytInitialPlayerResponse.streamingData.serverAbrStreamingUrl`から来ることを突き止めるとともに、これを上書きするとエラーが出ることを報告。Yuki2718、`ytInitialPlayerResponse.playerConfig.ssapConfig`も同時に上書きすることでエラーを解消し、uBlock OriginとAdGuardにルール配信。
 
