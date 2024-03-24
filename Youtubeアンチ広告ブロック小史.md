@@ -1,6 +1,6 @@
-Youtubeに関する議論を行っているList Authors ChatはSlack無料版のため、90日更新がないスレッドは見られなくなる。将来知りたいと思ったとしてもそのころにはなくなっているため、備忘録としてここに残します（非公開にする可能性あり）。
+Youtubeに関する議論を行っているList Authors ChatはSlack無料版であるため、90日更新がないスレッドは見られなくなります。将来知りたいと思うころにはなくなっているので、概要をまとめてここに残しておきます。
 
-AdamWrはAdGuard、stephenhawk8054とYuki2718はuBlock OriginでYoutubeのアンチ広告ブロック解析・対応を担当。Braveのryanbrをはじめとした関係者すべてを合わせてここでは合同チームと呼ぶ。gorhillはuBlock Originの開発者。BraveはQuick fixesを除くuBlock Originのフィルターリストと自前の組込みリストを用いている点に注意。敬称略。
+AdamWrはAdGuard、stephenhawk8054はuBlock Origin、Yuki2718はそれら両方とEasyListでYoutubeのアンチ広告ブロック解析・対応を担当。Braveのryanbrをはじめとした関係者すべてを合わせてここでは合同チームと呼ぶ。gorhillはuBlock Originの開発者。BraveはQuick fixesを除くuBlock Originのフィルターリストと自前の組込みリストを用いている点に注意。敬称略。
 
 ### 2023/05
 
@@ -8,9 +8,9 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 - 2023/05/11 stephenhawk8054とYuki2718、手探りで関係しそうなプロパティを集めRedditでユーザーにテストを依頼。
 
-- 2023/05/12 Ghacksが上記ルールをYoutubeのアンチ広告ブロック対策と誤報。
+- 2023/05/12 Ghacksが上記ルールをYoutubeのアンチ広告ブロック対策と誤報道。
 
-- 2023/05/14 AdamWr、検知対象を`json-prune`と突き止め、テスト対象でなくても検知を確認する方法を開発。警告を削除する方法、`obligatoryProps`を用いて`json-prune`の検知を迂回する方法、およびA/Bテストフラグ`enable_ab_em_pl`を上書きする方法を同時に提案。Brave組込みのリストとAdGuard実験フィルタで採用。Braveのフィードバックで有効性が確認される。
+- 2023/05/14 AdamWr、検知対象を`json-prune`ルールと突き止め、テスト対象でなくても検知を確認する方法を開発。警告を削除する方法、`obligatoryProps`を用いて検知を迂回する方法、およびA/Bテストフラグ`enable_ab_em_pl`を上書きする方法を同時に提案。Brave組込みのリストとAdGuard実験フィルタで採用。Braveのフィードバックで有効性が確認される。
 
 - 2023/05/17 Braveのフィードバックから、警告を無視した場合のクールダウン期間は5時間と判明。uBlock Originは警告が無視可能である点を考慮し、デフォルトでは一部のルールのみ採用。
 
@@ -22,7 +22,7 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 - 2023/06/16 AdGuard, uBlock Originともにカウンターに対する最初の対応。
 
-- 2023/06/20 Youtube側の二度目のカウンター。AdGuard, uBlock Originともに同日対応。
+- 2023/06/20 Youtube側の二度目のカウンター。AdGuard, uBlock Originともに同日内に対応。
 
 - 2023/06/21 合同チーム、`json-prune`ではなく`trusted-replace-fetch-response`を用いた広告除去をテストし有効性を確認。
 
@@ -52,7 +52,7 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 - 2023/09/22 uBlock Origin、Firefox ESR 102やChrome portable 103.0.5060.134では`json-prune-fetch-response`が正常に機能しないことが判明したため、`trusted-replace-fetch-response`に切り替え。
 
-- 2023/09/27 EasyList、Adblock PlusのAslatielによるスクリプトレットによるブロックが失敗したとき用のフォールバックルールを採用。
+- 2023/09/27 EasyList、Adblock PlusのAslatielの提案により、スクリプトレットによるブロックが失敗したとき用のフォールバックルールを採用。
 
 ### 2023/10
 
@@ -145,3 +145,21 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 - 2024/01/28 uBlock Origin、キャッシュを削除する`rpnt`ルールを追加。
 
 - 2024/01/31 uBlock Origin、開発者ビルド限定で`remove-cache-storage-item`ルールを追加。
+
+### 2024/02（暫定版）
+
+- 2024/02/16 Brave、Yuki2718の提案により2023/09/27にEasyListに追加されたルールの改良版を有効化するが、ショートおよびPremium会員で不具合が生じたため再度無効化。Yuki2718、この問題の調査でPremiumに加入しPremiumの効果が完全にサーバーサイドであることを確認。クライエントサイドでPremiumの効果を得るような操作ができないか、という提案が初期に出されていた。
+
+- 2024/02/17 AdGuard、2023/09/27にEasyListに追加されたルールと同様のものがコンテンツブロッカー向けにまだ残っていたため当該ルールを修正。
+
+- 2024/02/21 Youtube、スクリプトID`09f82e1d`より動画フェッチ用のURLを変更、これに伴いAdGuardとBraveで広告が漏れるようになる。いずれも数時間内に対応。uBlock Originは`uritransform`により影響を受けず。一方、これによりプレイヤーが正しくスケールされない問題が発生。
+
+- 2024/02/22 stephenhawk8054、上記問題の緩和のためキャッシュを削除する`rpnt`ルールを調整。Youtube、問題があったのかスクリプトを02//21以前のものに巻き戻す。
+
+- 2024/02/24 SSAP広告に関する情報が初めて確認される。これは一部のアカウントのみを対象とし、フラグ操作などで配信させることはできない。通常のスキップができないことに加え、`ad-interrupting`などのクラスを持たないためAd Speedupでもスキップ不可（指定をただせばスキップ可）。Yuki2718、2024/02/17にAdGuardがコンテンツブロッカー向けに有効化した、スクリプトレット失敗時のフォールバックルールをuBlock Originに追加。
+
+- 2024/02/25 uBlock Origin、Firefoxで`trusted-replace-fetch-response`ルールを無効化し`$replace`に一本化。Yuki2718、SSAP広告の痕跡を過去の`base.js`から追いこれが11月には存在していたことを確認。
+
+- 2024/02/26 stephenhawk8054とYuki2718、SSAP広告対象のRedditユーザーのアカウント共有を得て分析。stephenhawk8054、広告URLが`ytInitialPlayerResponse.streamingData.serverAbrStreamingUrl`から来ることを突き止めるとともに、これを上書きするとエラーが出ることを報告。Yuki2718、`ytInitialPlayerResponse.playerConfig.ssapConfig`も同時に上書きすることでエラーを解消し、uBlock OriginとAdGuardにルール配信。
+
+- 2024/02/28 uBlock Originで上記ルールに適用URLを指定しなかったことによる遅延が確認され、ルールを調整。Brave、iOS向けにSSAP広告用ルールを追加。
