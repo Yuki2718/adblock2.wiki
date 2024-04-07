@@ -78,7 +78,7 @@ Youtubeが一部ユーザーに無視可能な警告を表示するテストを�
 
 - 2023/10/16 uBlock Origin、URLを置換する`urltransform`（のちの`uritransform`）を実装。
 
-- 2023/10/17 Braveが正規表現内のカンマのエスケープに対応していないため広告漏れが発生。uBlock Origin側でシングルクォーテーションを用いエスケープを排除して対応。Youtube、A/Bテスト`ab_det_gen_re`下でより迂回の難しい罠リクエストを使用開始。uBlock Origin、`ab_det_gen_re`フラグの上書きをテスト。
+- 2023/10/17 Braveがスクリプトレット内変数のシングルクォーテーションによる囲い込みに対応していないため広告漏れが発生。uBlock Origin側で変数内のカンマをエスケープし、シングルクォーテーションを排除して対応。Youtube、A/Bテスト`ab_det_gen_re`下でより迂回の難しい罠リクエストを使用開始。uBlock Origin、`ab_det_gen_re`フラグの上書きをテスト。
 
 - 2023/10/18 AdGuard、フィルターの差分更新への取り組みを本格化し、各ブロッカー関係者に意見聴取。uBlock Origin、フィルター配布に使うjsDelivrを`@latest`に変更しタグ付け。AdGuard、AdGuardポップアップフィルタに警告の非表示ルールを試験的に追加。
 
