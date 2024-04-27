@@ -1,6 +1,6 @@
 Youtubeに関する議論を行っているList Authors ChatはSlack無料版であるため、90日更新がないスレッドは見られなくなります。将来知りたいと思うころにはなくなっているので、概要をまとめてここに残しておきます。
 
-AdamWrはAdGuard、stephenhawk8054はuBlock Origin、Yuki2718はそれら両方とEasyListでYoutubeのアンチ広告ブロック解析・対応を担当。Braveのryanbrをはじめとした関係者すべてを合わせてここでは合同チームと呼ぶ。gorhillはuBlock Originの開発者。BraveはQuick fixesを除くuBlock Originのフィルターリストと自前の組込みリストを用いている点に注意。敬称略。
+AdamWrはAdGuard、stephenhawk8054はuBlock Origin、Yuki2718はそれら両方とEasyListでYoutubeのアンチ広告ブロック解析・対応を担当。Braveのryanbrをはじめとした関係者すべてを合わせてここでは合同チームと呼ぶ。gorhillはuBlock Originの開発者。Braveは~~Quick fixesを除く~~uBlock Originのフィルターリストと自前の組込みリストを用いている点に注意（iOS版は別）。敬称略。（2024/04/27修正：現在はQuick fixedも使用）
 
 ### 2023/05
 
